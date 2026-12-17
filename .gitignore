@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Runtime data
+data/*.db
+reports/*.csv
+reports/*.txt
+reports/*.pdf
+
+# Environments
+venv/
+.venv/
+env/
